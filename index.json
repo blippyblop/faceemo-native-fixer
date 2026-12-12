@@ -1,0 +1,26 @@
+{
+  "name": "FaceEmo FT Fix",
+  "id": "dev.faceemo-ft-fix.vpm",
+  "url": "",
+  "packages": {
+    "dev.faceemo-ft-fix": {
+      "versions": {
+        "1.0.0": {
+          "name": "FaceEmo FT Fix",
+          "displayName": "FaceEmo FT Fix",
+          "description": "Build-time patch: lets FaceEmo and VRChat native Face Tracking coexist (unpins FT-driven blendshapes, removes FaceEmo blink, keeps eye tracking in emote states).",
+          "license": "MIT",
+          "author": { "name": "blippyblop" },
+          "unity": "2022.3",
+          "unityRelease": "22f1",
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.6",
+            "nadena.dev.ndmf": ">=1.0.0",
+            "jp.suzuryg.face-emo": ">=1.7.0"
+          },
+          "url": "RELEASE_URL_PLACEHOLDER"
+        }
+      }
+    }
+  }
+}
