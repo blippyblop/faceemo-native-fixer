@@ -22,7 +22,7 @@ It reads the FT names from the descriptor at build time, so it works with hand-c
 
 ## Install
 
-**Option A — unitypackage.** `Assets > Import Package > Custom Package…` and pick `FaceEmoFTFix.unitypackage` from [Releases](../../releases).
+**Option A — unitypackage.** `Assets > Import Package > Custom Package…` and pick `FaceEmoFTFix-1.0.0.unitypackage` from the [v1.0.0 release](../../releases/tag/v1.0.0) (or `release/` in a checkout).
 
 **Option B — VCC / VPM.** Add this repository as a VPM listing (`vcc://vpm/addRepo?url=<raw URL of index.json>`), then add *FaceEmo FT Fix* to the project.
 
