@@ -8,6 +8,8 @@ Tested on Unity 2022.3.22f1, VRChat SDK 3.10.6, Modular Avatar 1.16.2, VRCFury 1
 
 FaceEmo bakes an always-on FX layer, `[ USER EDIT ] DEFAULT FACE`, whose clip resets every face blendshape to 0 so expressions start from a clean face. If those shapes are the ones native face tracking drives, the animator's constant 0 overrides the tracking values and the face stays still. Two related FaceEmo behaviours compound it: it replaces blink with animation, and its emote states set *Tracking Control → Eyes: Animation*, which freezes gaze while a gesture expression is held.
 
+Warning: NOT TESTED with mouth tracking because I don't have one. 
+
 ## What it does
 
 An NDMF pass that runs **after VRCFury's build-time Face Tracking feature and before Avatar Optimizer** (i.e. once the final FT blendshape names are known) and rewrites FaceEmo's layers in the merged FX:
@@ -24,13 +26,13 @@ It reads the FT names from the descriptor at build time, so it works with hand-c
 
 **Option A — unitypackage.** `Assets > Import Package > Custom Package…` and pick `FaceEmoFTFix-1.0.0.unitypackage` from the [v1.0.0 release](../../releases/tag/v1.0.0) (or `release/` in a checkout).
 
-**Option B — VCC / VPM.** Add this repository as a VPM listing (`vcc://vpm/addRepo?url=<raw URL of index.json>`), then add *FaceEmo FT Fix* to the project.
+**Option B — plain copy.** Copy the `Assets/FaceEmoFTFix` folder into any project's `Assets/`.
 
-**Option C — plain copy.** Copy the `Assets/FaceEmoFTFix` folder into any project's `Assets/`.
-
-Requires VRC SDK Avatars 3.10.6 or newer, NDMF, and FaceEmo.
+Requires VRC SDK Avatars 3.10.6 or newer, NDMF (comes with modular avatar), and FaceEmo.
 
 ## Use
+
+Drag and drop it onto your avatar root on the hierarchy. 
 
 1. Drag `Assets/FaceEmoFTFix/FaceEmo_FT_Fix.prefab` onto the avatar root (anywhere under the avatar works).
 2. Leave it as a **sibling** of FaceEmo's `FaceEmoPrefab`, not a child of it — FaceEmo deletes and recreates its own prefab on re-apply.
